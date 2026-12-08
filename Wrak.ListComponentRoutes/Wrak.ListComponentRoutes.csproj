@@ -5,7 +5,7 @@
     <Version>11.0.0</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryType>git</RepositoryType>
-    <Description>A middleware nuget package for listing all routeable Razor components in an ASP.NET Core app.</Description>
+    <Description>Development-time ASP.NET Core middleware that serves a page listing every routable Razor/Blazor component (@page) in your app, with its route templates. Handy for finding and debugging Blazor routes.</Description>
     <Authors>William Rakocy</Authors>
     <PackageId>Wrak.ListComponentRoutes</PackageId>
     <Product>Wrak.ListComponentRoutes</Product>
@@ -14,8 +14,18 @@
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <PackageProjectUrl>https://github.com/wrakocy/ListComponentRoutes</PackageProjectUrl>
     <RepositoryUrl>https://github.com/wrakocy/ListComponentRoutes</RepositoryUrl>
-    <PackageTags>aspnetcore razor blazor components routes middleware</PackageTags>
+    <PackageTags>aspnetcore razor blazor razor-components routing routes middleware debugging developer-tools dotnet</PackageTags>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components" Version="11.0.0" />
