@@ -35,7 +35,7 @@ services.AddListComponentRoutes(options =>
 if (env.IsDevelopment())
 {
     app.UseListComponentRoutes();
-    app.UseDeveloperExceptionPage();
+    ...
 }
 ```
 If it's working you should see output like this listing all routeable Razor components in the configured assembly or assemblies:
