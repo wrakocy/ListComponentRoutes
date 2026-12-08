@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.31702.278
+# Visual Studio Version 18
+VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{FA8459EC-8706-452D-9EEE-EF374CD9542A}"
 EndProject
@@ -13,16 +13,17 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "docs", "docs", "{2762D462-7
 		screenshot.png = screenshot.png
 	EndProjectSection
 EndProject
-Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".azure", ".azure", "{799D5313-E8D4-4810-820A-587721A0BBF1}"
-	ProjectSection(SolutionItems) = preProject
-		azure-pipelines.yml = azure-pipelines.yml
-	EndProjectSection
-EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Wrak.ListComponentRoutes", "Wrak.ListComponentRoutes\Wrak.ListComponentRoutes.csproj", "{A87A7481-3D8D-4725-84F5-175E56EBD5A9}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Wrak.ListComponentRoutes.Tests", "Wrak.ListComponentRoutes.Tests\Wrak.ListComponentRoutes.Tests.csproj", "{339758EB-AC3F-48D7-B0D5-566ADE21CCCC}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Wrak.ListComponentRoutes.Tests.WebApp", "Wrak.ListComponentRoutes.Tests.WebApp\Wrak.ListComponentRoutes.Tests.WebApp.csproj", "{F5E14ADE-4562-46B8-808B-3AAA169BD738}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{CFE6CAD3-1DD0-43DB-BCA8-E6613E5A3E60}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\build.yml = .github\workflows\build.yml
+		.github\workflows\publish.yml = .github\workflows\publish.yml
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
