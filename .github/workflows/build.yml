@@ -25,6 +25,9 @@ jobs:
       - name: Restore
         run: dotnet restore Wrak.ListComponentRoutes.sln
 
+      - name: Verify formatting
+        run: dotnet format Wrak.ListComponentRoutes.sln --verify-no-changes --no-restore
+
       - name: Build
         run: dotnet build Wrak.ListComponentRoutes.sln -c Release --no-restore
 
