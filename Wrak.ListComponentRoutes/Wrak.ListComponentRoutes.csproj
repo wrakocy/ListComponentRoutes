@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net11.0</TargetFramework>
-    <Version>11.0.0</Version>
+    <Version>11.0.1</Version>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryType>git</RepositoryType>
     <Description>Development-time ASP.NET Core middleware that serves a page listing every routable Razor/Blazor component (@page) in your app, with its route templates. Handy for finding and debugging Blazor routes.</Description>
